@@ -11,17 +11,18 @@ Welcome to the official distribution repository for the **CGIT EspoCRM Enterpris
 
 ## 📦 Available Extension Packages
 
-This suite is available either as an **All-in-One Enterprise Bundle** or as **6 standalone modular extensions**:
+This suite is available either as an **All-in-One Enterprise Bundle** or as **7 standalone modular extensions**:
 
 | # | Package File | Size | Name | Key Purpose |
 |:---:|:---|:---:|:---|:---|
-| 👑 | **`espocrm-enterprise-custom-suite-1.0.0.zip`** | **278 KB** | **Enterprise Custom Suite (Bundle)** | **Recommended:** Installs all 6 extensions in a single package. |
+| 👑 | **`espocrm-enterprise-custom-suite-1.0.0.zip`** | **339 KB** | **Enterprise Custom Suite (Bundle)** | **Recommended:** Installs the enterprise suite in a single package. |
 | 1 | `espocrm-personalization-1.0.0.zip` | 34.7 KB | **Personalization & Branding** | Full white-labeling: logos, favicons, login view, navbar, notifications. |
-| 2 | `espocrm-activity-monitor-1.0.0.zip` | 31.4 KB | **Activity Monitor** | Executive oversight dashboard, KPI counters, active users & diff tracking. |
-| 3 | `espocrm-product-service-1.0.0.zip` | 86.6 KB | **Product & Service Catalogue** | Central product catalog, pricing rules, stream isolation & entity links. |
-| 4 | `espocrm-saas-subscriptions-1.0.0.zip` | 100.2 KB | **SaaS Subscriptions & Plans** | Recurring subscription plans, billing cycles, change audit & snapshotting. |
+| 2 | `espocrm-activity-monitor-1.0.0.zip` | 32.3 KB | **Activity Monitor** | Executive oversight dashboard, KPI counters, active users & diff tracking. |
+| 3 | `espocrm-product-service-1.0.0.zip` | 105.5 KB | **Product & Service Catalogue** | Central product catalog, pricing rules, stream isolation & entity links. |
+| 4 | `espocrm-saas-subscriptions-1.0.0.zip` | 57.3 KB | **SaaS Subscriptions & Plans** | Recurring subscription plans, billing cycles, change audit & snapshotting. |
 | 5 | `espocrm-web-push-notifications-1.0.0.zip` | 83.6 KB | **Web Push & Desktop Alerts** | Real-time browser push notifications (VAPID) & meeting alert reminders. |
-| 6 | `espocrm-sales-productivity-pack-1.0.0.zip` | 84.6 KB | **Sales Productivity Pack** | Auto-lookup, calendar week cards, auto-invites & meeting quick-fills. |
+| 6 | `espocrm-sales-productivity-pack-1.0.0.zip` | 16.6 KB | **Sales Productivity Pack** | Auto-lookup, calendar week cards, auto-invites & meeting quick-fills. |
+| 7 | `espocrm-performance-analytics-1.0.3.zip` | 45.7 KB | **Performance Analytics** | 5-tab sales, product, employee & call analytics dashboard with MoM/YoY comparisons and CSV exports. |
 
 ---
 
